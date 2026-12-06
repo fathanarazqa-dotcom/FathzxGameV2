@@ -44,8 +44,8 @@ object SurfaceFlingerFpsReader {
                 .filter { it > 0L }
                 .distinct()
                 .sorted()
-                .takeLast(40)
                 .toList()
+                .takeLast(40)
             if (timestamps.size < 3) continue
             val span = timestamps.last() - timestamps.first()
             if (span <= 0L) continue
